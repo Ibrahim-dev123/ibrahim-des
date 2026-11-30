@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Muhammad Ibrahim – BSCS Student &amp; C++ Programmer</title>
+<style>
+:root{--bg:#faf8f4;--surface:#fff;--text:#1f2430;--muted:#5d6472;--accent:#2f5d50;--accent-soft:#e3efea;--line:#e6e2da;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14181c;--surface:#1c2227;--text:#eceae4;--muted:#a3a9b3;--accent:#7fc4ad;--accent-soft:#223630;--line:#2c343b;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#14181c;--surface:#1c2227;--text:#eceae4;--muted:#a3a9b3;--accent:#7fc4ad;--accent-soft:#223630;--line:#2c343b;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Georgia,"Times New Roman",serif;line-height:1.65}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+nav{display:flex;gap:18px;flex-wrap:wrap;padding:20px 0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:.9rem}
+nav a{color:var(--muted);text-decoration:none}
+nav a:hover{color:var(--accent)}
+header.hero{padding:48px 0 40px}
+.tag{font-family:system-ui,sans-serif;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+h1{font-size:clamp(2.2rem,7vw,3.6rem);line-height:1.1;margin:.3em 0}
+.lead{font-size:1.2rem;color:var(--muted);max-width:640px}
+.btn{display:inline-block;margin-top:20px;margin-right:10px;padding:11px 20px;border-radius:999px;background:var(--accent);color:var(--bg);font-family:system-ui,sans-serif;font-weight:600;text-decoration:none;font-size:.95rem}
+.btn.alt{background:transparent;color:var(--accent);border:1.5px solid var(--accent)}
+section{padding:40px 0;border-top:1px solid var(--line)}
+h2{font-size:1.7rem;margin:0 0 20px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px}
+.card h3{margin:.2em 0 .4em;font-size:1.15rem}
+.card p{margin:0 0 12px;color:var(--muted);font-size:.97rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-family:system-ui,sans-serif;font-size:.8rem;padding:4px 10px;border-radius:999px;background:var(--accent-soft);color:var(--accent)}
+.item{padding:0 0 18px 18px;border-left:2px solid var(--line)}
+.item b{display:block}
+.item span{font-family:system-ui,sans-serif;font-size:.85rem;color:var(--muted)}
+a.mail{color:var(--accent);font-weight:600}
+footer{padding:32px 0 40px;border-top:1px solid var(--line);color:var(--muted);font-family:system-ui,sans-serif;font-size:.9rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><a href="#about">About</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+
+<header class="hero">
+<div class="tag">BSCS Student · C++ Programmer</div>
+<h1>Hi, I’m Muhammad Ibrahim.</h1>
+<p class="lead">I’m a first-semester Computer Science student at Air University. I love programming, and I’m building my skills in C++ one project at a time.</p>
+<a class="btn" href="#projects">See my projects</a><a class="btn alt" href="#contact">Contact me</a>
+</header>
+
+<section id="about">
+<h2>About me</h2>
+<p>I recently started my BS in Computer Science at Air University, and programming is the part of the degree I enjoy most. I learn best by building things, so I’ve already created several C++ projects, from a simple calculator to a library management system. I’m always looking for the next problem to solve and the next concept to learn.</p>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+<div class="grid">
+<div class="card"><h3>Library Management System</h3><p>A C++ program for managing a library’s records, built to practice structuring a larger program with multiple features.</p><div class="chips"><span class="chip">C++</span><span class="chip">Data handling</span></div></div>
+<div class="card"><h3>Calculator</h3><p>A C++ calculator that takes user input and performs arithmetic operations, one of my first projects for learning program logic.</p><div class="chips"><span class="chip">C++</span><span class="chip">Logic</span></div></div>
+<div class="card"><h3>More on the way</h3><p>I’m working on new C++ projects as my course progresses. Check back soon.</p><div class="chips"><span class="chip">In progress</span></div></div>
+</div>
+</section>
+
+<section id="education">
+<h2>Education</h2>
+<div class="item"><b>BS Computer Science (BSCS)</b><span>Air University · 2026 – Present · First semester</span></div>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<div class="chips">
+<span class="chip">C++</span><span class="chip">Programming fundamentals</span><span class="chip">Problem solving</span><span class="chip">Logical thinking</span><span class="chip">Eager to learn</span>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<p>Want to talk about a project or collaborate? Email me at <a class="mail" href="mailto:muhammadibrahim@123gmail.com">muhammadibrahim@123gmail.com</a>.</p>
+</section>
+
+<footer>© 2026 Muhammad Ibrahim</footer>
+</div>
+</body>
+</html>
